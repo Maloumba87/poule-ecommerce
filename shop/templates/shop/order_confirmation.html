@@ -1,0 +1,18 @@
+<!-- shop/templates/shop/order_confirmation.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Merci pour votre commande !</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .success { color: green; }
+    </style>
+</head>
+<body>
+    <h1 class="success">✅ Commande confirmée !</h1>
+    <p>Merci <strong>{{ order.name }}</strong>, votre commande n°<strong>{{ order.id }}</strong> a bien été enregistrée.</p>
+    <p><strong>Total :</strong> {{ order.total }} €</p>
+    <p>Vous recevrez un email de confirmation à <strong>{{ order.email }}</strong>.</p>
+    <a href="{% url 'home' %}">← Retour à l’accueil</a>
+</body>
+</html>
